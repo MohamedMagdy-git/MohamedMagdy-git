@@ -1,5 +1,5 @@
 <h1 align="left">Hi 👋, I'm Mohamed Magdy</h1>
-<h3 align="left">Senior Full-Stack Developer | React, Next.js & Node.js | Product Engineer</h3>
+<h3 align="left">Full-Stack Product Engineer | React, Next.js, Node.js</h3>
 
 <p align="left">
   Full-Stack Developer with 3+ years of experience building scalable B2B SaaS platforms, analytics products, and AI-powered applications.
